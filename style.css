@@ -1,9 +1,16 @@
 body{
-    background-color: blue;
+    background-color: #F7F1DE;
 }
 h1{
-    color: white;
+    color: #B0BA99;
 }
 h2{
-    color: whitesmoke;
+    color: #B0BA99;
+}
+
+.roboto-abbey {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
 }
